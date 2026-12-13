@@ -42,6 +42,7 @@ export default defineConfig({
         ...devices['Desktop Chrome'],
         storageState: 'storageState.json',
       },
+      dependencies: ['setup'],
     },
 
     {

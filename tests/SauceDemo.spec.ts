@@ -6,9 +6,9 @@ import { expect } from '@playwright/test';
 
 test('Validate Login', async ({ page, login }) => {
 
-    await login.openapp();
+    //await login.openapp();
 
-    await login.dologin();
+   // await login.dologin();
 
     await expect(page).toHaveURL(testData.url.inventoryPageUrl);
 
@@ -16,9 +16,10 @@ test('Validate Login', async ({ page, login }) => {
 
 test('Validate Cart', async ({ page, login, productList }) => {
 
-    await login.openapp();
+    //await login.openapp();
 
-    await login.dologin();
+    //await login.dologin();
+    await page.waitForTimeout(5000);
     await expect(page).toHaveURL(/inventory.html/);
 
     await productList.addproducttocart();
@@ -29,9 +30,9 @@ test('Validate Cart', async ({ page, login, productList }) => {
 
 test('Validate Cartitem', async ({ page, login, productList, cart }) => {
 
-    await login.openapp();
+    //await login.openapp();
 
-    await login.dologin();
+    //await login.dologin();
     await expect(page).toHaveURL(/inventory.html/);
 
     await productList.addproducttocart();
